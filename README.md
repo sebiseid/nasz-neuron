@@ -67,3 +67,10 @@ Hardware used: GTX 1650 Ti (4 GB) laptop; the 131 072-neuron run used a Modal A1
 ## Data
 
 Connectome and synapse-sign predictions: Fenyves B. G., Szilágyi G. S., Vassy Z., Sőti C., Csermely P. (2020), *Synaptic polarity and sign-balance prediction using gene expression data in the Caenorhabditis elegans chemical synapse neuronal connectome network*, PLoS Comput Biol. Data: https://github.com/bank-fenyves/CeConn-SignPrediction
+
+## License
+
+* **Code:** [PolyForm Noncommercial 1.0.0](LICENSE). Free for research, education and personal non-commercial use; any commercial use is not permitted.
+* **Results and logs** (`results/`): [CC BY-NC 4.0](results/LICENSE). Share and adapt with attribution, non-commercial only.
+
+For commercial use, contact the author.
