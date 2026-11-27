@@ -1,0 +1,14 @@
+neurony | widziane | NIEwidziane
+neuronow:  10 | liczb w neuronach:   530 | widziane:  57.2% | NIEwidziane:  47.2%
+neuronow:  12 | liczb w neuronach:   636 | widziane:  49.5% | NIEwidziane:  37.4%
+neuronow:  14 | liczb w neuronach:   742 | widziane:  73.2% | NIEwidziane:  59.5%
+neuronow:  16 | liczb w neuronach:   848 | widziane:  71.2% | NIEwidziane:  56.2%
+neuronow:  18 | liczb w neuronach:   954 | widziane:  83.3% | NIEwidziane:  68.9%
+neuronow:  20 | liczb w neuronach:  1060 | widziane:  84.5% | NIEwidziane:  74.8%
+neuronow:  22 | liczb w neuronach:  1166 | widziane:  89.7% | NIEwidziane:  74.2%
+neuronow:  24 | liczb w neuronach:  1272 | widziane:  95.1% | NIEwidziane:  87.2%
+neuronow:  28 | liczb w neuronach:  1484 | widziane:  97.8% | NIEwidziane:  89.1%
+neuronow:  32 | liczb w neuronach:  1696 | widziane:  99.4% | NIEwidziane:  93.1%
+neuronow:  48 | liczb w neuronach:  2544 | widziane: 100.0% | NIEwidziane:  90.2%
+neuronow:  64 | liczb w neuronach:  3392 | widziane: 100.0% | NIEwidziane:  66.5%
+koniec: wto, 24 lis 2026, 20:11:55 CET

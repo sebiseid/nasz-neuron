@@ -1,0 +1,34 @@
+~/male_modele/venv/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:377: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+licze na: NVIDIA GeForce GTX 1650 Ti
+   krok  1000 | widziane  42.7% | NIEwidziane   4.4% | strata 2.1877
+   krok  2000 | widziane  96.3% | NIEwidziane  82.6% | strata 0.7660
+   krok  3000 | widziane  97.3% | NIEwidziane  90.0% | strata 0.6835
+   krok  4000 | widziane  98.0% | NIEwidziane  91.8% | strata 0.7026
+   krok  5000 | widziane  96.4% | NIEwidziane  88.4% | strata 0.7935
+   krok  6000 | widziane  98.2% | NIEwidziane  91.9% | strata 0.7228
+   krok  7000 | widziane  98.9% | NIEwidziane  94.2% | strata 0.6632
+   krok  8000 | widziane  99.7% | NIEwidziane  96.1% | strata 0.6557
+   krok  9000 | widziane  99.3% | NIEwidziane  95.5% | strata 0.6467
+   krok 10000 | widziane  99.4% | NIEwidziane  96.4% | strata 0.6265
+   krok 11000 | widziane  98.9% | NIEwidziane  94.8% | strata 0.6706
+   krok 12000 | widziane  98.4% | NIEwidziane  94.4% | strata 0.6762
+   krok 13000 | widziane  98.6% | NIEwidziane  93.5% | strata 0.6905
+   krok 14000 | widziane  99.4% | NIEwidziane  96.2% | strata 0.6126
+   krok 15000 | widziane  99.4% | NIEwidziane  96.1% | strata 0.6006
+   krok 16000 | widziane  99.4% | NIEwidziane  96.9% | strata 0.5944
+   krok 17000 | widziane  99.1% | NIEwidziane  96.6% | strata 0.6191
+   krok 18000 | widziane  99.7% | NIEwidziane  97.1% | strata 0.6380
+   krok 19000 | widziane  99.5% | NIEwidziane  97.1% | strata 0.6232
+   krok 20000 | widziane  99.0% | NIEwidziane  95.3% | strata 0.6683
+   krok 21000 | widziane  99.5% | NIEwidziane  95.8% | strata 0.6417
+   krok 22000 | widziane  99.4% | NIEwidziane  95.9% | strata 0.6445
+   krok 23000 | widziane  98.8% | NIEwidziane  95.7% | strata 0.6423
+   krok 24000 | widziane  99.1% | NIEwidziane  96.0% | strata 0.6504
+   krok 25000 | widziane  99.5% | NIEwidziane  97.0% | strata 0.5952
+   krok 26000 | widziane  99.5% | NIEwidziane  96.8% | strata 0.6067
+   krok 27000 | widziane  99.3% | NIEwidziane  96.2% | strata 0.6330
+   krok 28000 | widziane  99.4% | NIEwidziane  95.9% | strata 0.6387
+   krok 29000 | widziane  99.4% | NIEwidziane  96.3% | strata 0.6148
+   krok 30000 | widziane  99.1% | NIEwidziane  95.5% | strata 0.6566
+DRZEWO neuronow:   32 | synaps:   2304 | widziane:  99.1% | NIEwidziane:  95.5% | skok: 2000 | fale [11, 16, 32, 44, 48] (93%) | czas   782 s

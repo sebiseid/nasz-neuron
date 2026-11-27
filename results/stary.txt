@@ -1,0 +1,36 @@
+~/male_modele/venv/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:377: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+licze na: NVIDIA GeForce GTX 1650 Ti
+   krok  1000 | widziane  26.9% | NIEwidziane   0.4%
+   krok  2000 | widziane  32.9% | NIEwidziane   0.7%
+   krok  3000 | widziane  39.4% | NIEwidziane   2.1%
+   krok  4000 | widziane  44.0% | NIEwidziane   2.6%
+   krok  5000 | widziane  58.9% | NIEwidziane   9.1%
+   krok  6000 | widziane  79.1% | NIEwidziane  28.4%
+   krok  7000 | widziane  84.7% | NIEwidziane  40.5%
+   krok  8000 | widziane  88.2% | NIEwidziane  45.6%
+   krok  9000 | widziane  89.6% | NIEwidziane  51.9%
+   krok 10000 | widziane  95.0% | NIEwidziane  71.0%
+   krok 11000 | widziane  95.7% | NIEwidziane  73.8%
+   krok 12000 | widziane  96.9% | NIEwidziane  78.6%
+   krok 13000 | widziane  97.6% | NIEwidziane  82.9%
+   krok 14000 | widziane  97.7% | NIEwidziane  84.2%
+   krok 15000 | widziane  97.6% | NIEwidziane  83.5%
+   krok 16000 | widziane  98.5% | NIEwidziane  87.7%
+   krok 17000 | widziane  98.9% | NIEwidziane  90.7%
+   krok 18000 | widziane  99.1% | NIEwidziane  90.7%
+   krok 19000 | widziane  98.9% | NIEwidziane  90.9%
+   krok 20000 | widziane  98.9% | NIEwidziane  90.7%
+   krok 21000 | widziane  99.1% | NIEwidziane  91.2%
+   krok 22000 | widziane  99.1% | NIEwidziane  91.8%
+   krok 23000 | widziane  99.0% | NIEwidziane  91.8%
+   krok 24000 | widziane  99.4% | NIEwidziane  93.1%
+   krok 25000 | widziane  99.4% | NIEwidziane  93.7%
+   krok 26000 | widziane  99.6% | NIEwidziane  93.8%
+   krok 27000 | widziane  99.7% | NIEwidziane  93.9%
+   krok 28000 | widziane  99.7% | NIEwidziane  93.8%
+   krok 29000 | widziane  99.5% | NIEwidziane  93.1%
+   krok 30000 | widziane  99.4% | NIEwidziane  93.1%
+neuronow:   32 | liczb w neuronach:   1696 | widziane:  99.4% | NIEwidziane:  93.1% | VRAM    14 MB | czas    78 s
+
+Test 7+5 mod 97 = 12 (poprawnie: 12)

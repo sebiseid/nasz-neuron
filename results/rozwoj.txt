@@ -1,0 +1,22 @@
+~/male_modele/venv/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:377: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+licze na: NVIDIA GeForce GTX 1650 Ti
+
+--- 1. WZROST ---
+8 neuronow             | neuronow   8 | synaps   384 | widziane  25.6% | NIEwidziane  16.1%
+urosl do 16            | neuronow  16 | synaps   768 | widziane  56.1% | NIEwidziane  37.8%
+urosl do 32            | neuronow  32 | synaps  1536 | widziane  91.0% | NIEwidziane  50.3%
+urosl do 64            | neuronow  64 | synaps  3072 | widziane 100.0% | NIEwidziane  29.9%
+
+--- 2. NAUKA ---
+po nauce               | neuronow  64 | synaps  3072 | widziane 100.0% | NIEwidziane  40.6%
+
+--- 3. PRZYCINANIE ---
+przyciecie 1 (-40%)    | neuronow  64 | synaps  1844 | widziane  99.4% | NIEwidziane  42.0%
+przyciecie 2 (-25%)    | neuronow  64 | synaps  1383 | widziane  99.7% | NIEwidziane  39.7%
+przyciecie 3 (-15%)    | neuronow  64 | synaps  1176 | widziane  99.6% | NIEwidziane  43.2%
+przyciecie 4 (-10%)    | neuronow  64 | synaps  1059 | widziane  99.4% | NIEwidziane  43.8%
+przyciecie 5 (-5%)     | neuronow  64 | synaps  1007 | widziane  99.7% | NIEwidziane  63.5%
+
+Zostalo 1007 z 3072 synaps (33%).
+Test 7+5 mod 97 = 12 (poprawnie: 12)

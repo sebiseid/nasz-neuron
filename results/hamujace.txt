@@ -1,0 +1,27 @@
+~/male_modele/venv/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:377: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+licze na: NVIDIA GeForce GTX 1650 Ti
+   krok  3000 | widziane  26.1% | NIEwidziane   0.4%
+   krok  6000 | widziane  27.3% | NIEwidziane   0.4%
+   krok  9000 | widziane  27.6% | NIEwidziane   0.4%
+   krok 12000 | widziane  28.0% | NIEwidziane   0.4%
+   krok 15000 | widziane  27.9% | NIEwidziane   0.4%
+   krok 18000 | widziane  27.8% | NIEwidziane   0.4%
+   krok 21000 | widziane  27.9% | NIEwidziane   0.4%
+   krok 24000 | widziane  27.7% | NIEwidziane   0.4%
+   krok 27000 | widziane  27.9% | NIEwidziane   0.4%
+   krok 30000 | widziane  27.9% | NIEwidziane   0.4%
+neuronow:  32 (hamujacych 6) | widziane:  27.9% | NIEwidziane:   0.4%
+   krok  3000 | widziane  66.1% | NIEwidziane   0.5%
+   krok  6000 | widziane  71.0% | NIEwidziane   0.5%
+   krok  9000 | widziane  73.7% | NIEwidziane   0.6%
+   krok 12000 | widziane  74.9% | NIEwidziane   0.6%
+   krok 15000 | widziane  75.3% | NIEwidziane   0.6%
+   krok 18000 | widziane  75.7% | NIEwidziane   0.7%
+   krok 21000 | widziane  76.2% | NIEwidziane   0.7%
+   krok 24000 | widziane  76.7% | NIEwidziane   0.6%
+   krok 27000 | widziane  77.4% | NIEwidziane   0.6%
+   krok 30000 | widziane  77.0% | NIEwidziane   0.6%
+neuronow:  64 (hamujacych 13) | widziane:  77.0% | NIEwidziane:   0.6%
+
+Test 7+5 mod 97 = 16 (poprawnie: 12)

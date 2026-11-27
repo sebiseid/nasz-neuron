@@ -1,0 +1,49 @@
+~/male_modele/venv/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:377: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+licze na: NVIDIA GeForce GTX 1650 Ti
+   krok  3000 | widziane 100.0% | NIEwidziane   0.2%
+   krok  6000 | widziane 100.0% | NIEwidziane   0.4%
+   krok  9000 | widziane 100.0% | NIEwidziane   0.7%
+   krok 12000 | widziane 100.0% | NIEwidziane   1.1%
+   krok 15000 | widziane 100.0% | NIEwidziane   2.2%
+   krok 18000 | widziane 100.0% | NIEwidziane   6.5%
+   krok 21000 | widziane 100.0% | NIEwidziane  21.5%
+   krok 24000 | widziane 100.0% | NIEwidziane  40.4%
+   krok 27000 | widziane 100.0% | NIEwidziane  59.6%
+   krok 30000 | widziane 100.0% | NIEwidziane  72.3%
+neuronow:  512 | liczb w neuronach:  27136 | widziane: 100.0% | NIEwidziane:  72.3% | VRAM    83 MB | czas   190 s
+   krok  3000 | widziane 100.0% | NIEwidziane   0.1%
+   krok  6000 | widziane 100.0% | NIEwidziane   0.1%
+   krok  9000 | widziane 100.0% | NIEwidziane   0.5%
+   krok 12000 | widziane 100.0% | NIEwidziane   0.9%
+   krok 15000 | widziane 100.0% | NIEwidziane   2.6%
+   krok 18000 | widziane 100.0% | NIEwidziane  10.0%
+   krok 21000 | widziane 100.0% | NIEwidziane  20.6%
+   krok 24000 | widziane 100.0% | NIEwidziane  52.0%
+   krok 27000 | widziane 100.0% | NIEwidziane  68.5%
+   krok 30000 | widziane 100.0% | NIEwidziane  84.5%
+neuronow: 1024 | liczb w neuronach:  54272 | widziane: 100.0% | NIEwidziane:  84.5% | VRAM   158 MB | czas   375 s
+   krok  3000 | widziane 100.0% | NIEwidziane   0.1%
+   krok  6000 | widziane 100.0% | NIEwidziane   0.1%
+   krok  9000 | widziane 100.0% | NIEwidziane   0.2%
+   krok 12000 | widziane 100.0% | NIEwidziane   1.6%
+   krok 15000 | widziane 100.0% | NIEwidziane   2.0%
+   krok 18000 | widziane 100.0% | NIEwidziane   7.7%
+   krok 21000 | widziane 100.0% | NIEwidziane  30.1%
+   krok 24000 | widziane 100.0% | NIEwidziane  77.9%
+   krok 27000 | widziane 100.0% | NIEwidziane  96.4%
+   krok 30000 | widziane 100.0% | NIEwidziane  97.1%
+neuronow: 2048 | liczb w neuronach: 108544 | widziane: 100.0% | NIEwidziane:  97.1% | VRAM   314 MB | czas   710 s
+   krok  3000 | widziane 100.0% | NIEwidziane   0.1%
+   krok  6000 | widziane 100.0% | NIEwidziane   0.2%
+   krok  9000 | widziane 100.0% | NIEwidziane   0.4%
+   krok 12000 | widziane 100.0% | NIEwidziane   1.0%
+   krok 15000 | widziane 100.0% | NIEwidziane   4.5%
+   krok 18000 | widziane 100.0% | NIEwidziane  25.9%
+   krok 21000 | widziane 100.0% | NIEwidziane  77.0%
+   krok 24000 | widziane 100.0% | NIEwidziane  92.5%
+   krok 27000 | widziane 100.0% | NIEwidziane  96.9%
+   krok 30000 | widziane 100.0% | NIEwidziane  97.4%
+neuronow: 4096 | liczb w neuronach: 217088 | widziane: 100.0% | NIEwidziane:  97.4% | VRAM   628 MB | czas  1432 s
+
+Test 7+5 mod 97 = 12 (poprawnie: 12)

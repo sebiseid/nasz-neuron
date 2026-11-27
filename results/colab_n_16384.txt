@@ -1,0 +1,11 @@
+licze na: Tesla T4
+[W1125 19:27:21.362497875 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 740294656 bytes (free: 633143296, total: 15637086208).
+   krok  1000 | widziane 100.0% | NIEwidziane   0.0% | fale   16% | waga   173.5 | strata 0.0145
+   krok  2000 | widziane 100.0% | NIEwidziane   0.1% | fale   16% | waga   144.3 | strata 0.0076
+   krok  3000 | widziane 100.0% | NIEwidziane   0.1% | fale   16% | waga   139.3 | strata 0.0049
+   krok  4000 | widziane 100.0% | NIEwidziane   0.1% | fale   16% | waga   138.6 | strata 0.0033
+   krok  5000 | widziane 100.0% | NIEwidziane   0.2% | fale   16% | waga   139.9 | strata 0.0022
+   krok  6000 | widziane 100.0% | NIEwidziane   0.2% | fale   16% | waga   141.8 | strata 0.0015
+   krok  7000 | widziane 100.0% | NIEwidziane   0.1% | fale   16% | waga   143.6 | strata 0.0010
+   krok  8000 | widziane 100.0% | NIEwidziane   0.2% | fale   17% | waga   144.9 | strata 0.0007
+   krok  9000 | widziane 100.0% | NIEwidziane   0.2% | fale   17% | waga   146.0 | strata 0.0005

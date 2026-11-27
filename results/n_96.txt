@@ -1,0 +1,16 @@
+~/male_modele/venv/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:377: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+licze na: NVIDIA GeForce GTX 1650 Ti
+   krok  3000 | widziane  99.1% | NIEwidziane   0.5%
+   krok  6000 | widziane  99.8% | NIEwidziane   0.8%
+   krok  9000 | widziane 100.0% | NIEwidziane   1.5%
+   krok 12000 | widziane 100.0% | NIEwidziane   1.6%
+   krok 15000 | widziane 100.0% | NIEwidziane   1.9%
+   krok 18000 | widziane 100.0% | NIEwidziane   2.0%
+   krok 21000 | widziane 100.0% | NIEwidziane   4.3%
+   krok 24000 | widziane 100.0% | NIEwidziane   5.1%
+   krok 27000 | widziane 100.0% | NIEwidziane   4.6%
+   krok 30000 | widziane 100.0% | NIEwidziane   5.2%
+neuronow:  96 | liczb w neuronach:  5088 | widziane: 100.0% | NIEwidziane:   5.2%
+
+Test 7+5 mod 97 = 83 (poprawnie: 12)

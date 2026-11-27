@@ -1,0 +1,3 @@
+seed 1 | z zapachem: 100.0 / 100.0 / 100.0% | BEZ zapachu:   0.0 /   0.0 /   0.0%  (normalna/sciana/jeden nos)
+seed 2 | z zapachem: 100.0 / 100.0 / 100.0% | BEZ zapachu:   0.0 /   0.0 /   0.0%  (normalna/sciana/jeden nos)
+seed 3 | z zapachem: 100.0 / 100.0 / 100.0% | BEZ zapachu:   0.0 /   0.0 /   0.0%  (normalna/sciana/jeden nos)

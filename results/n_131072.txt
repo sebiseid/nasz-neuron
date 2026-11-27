@@ -1,0 +1,68 @@
+/usr/local/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:377: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+licze na: NVIDIA A100-SXM4-40GB
+   krok  1000 | widziane 100.0% | NIEwidziane   0.0% | fale   15% | waga   196.2 | strata 0.0449
+   krok  2000 | widziane 100.0% | NIEwidziane   0.1% | fale   15% | waga   156.1 | strata 0.0238
+   krok  3000 | widziane 100.0% | NIEwidziane   0.1% | fale   15% | waga   148.8 | strata 0.0161
+   krok  4000 | widziane 100.0% | NIEwidziane   0.1% | fale   16% | waga   146.6 | strata 0.0107
+   krok  5000 | widziane 100.0% | NIEwidziane   0.1% | fale   17% | waga   146.1 | strata 0.0072
+   krok  6000 | widziane 100.0% | NIEwidziane   0.5% | fale   18% | waga   146.1 | strata 0.0049
+   krok  7000 | widziane 100.0% | NIEwidziane   2.6% | fale   18% | waga   144.7 | strata 0.0033
+   krok  8000 | widziane 100.0% | NIEwidziane   3.4% | fale   19% | waga   143.8 | strata 0.0023
+   krok  9000 | widziane 100.0% | NIEwidziane   4.4% | fale   19% | waga   143.0 | strata 0.0016
+   krok 10000 | widziane 100.0% | NIEwidziane   5.0% | fale   19% | waga   142.5 | strata 0.0011
+   krok 11000 | widziane 100.0% | NIEwidziane   9.0% | fale   19% | waga   141.4 | strata 0.0007
+   krok 12000 | widziane 100.0% | NIEwidziane  13.5% | fale   19% | waga   140.4 | strata 0.0005
+   krok 13000 | widziane 100.0% | NIEwidziane  17.1% | fale   20% | waga   139.2 | strata 0.0003
+   krok 14000 | widziane 100.0% | NIEwidziane  21.9% | fale   20% | waga   137.6 | strata 0.0002
+   krok 15000 | widziane 100.0% | NIEwidziane  17.9% | fale   20% | waga   137.3 | strata 0.0002
+   krok 16000 | widziane 100.0% | NIEwidziane  15.9% | fale   20% | waga   137.5 | strata 0.0001
+   krok 17000 | widziane 100.0% | NIEwidziane  18.9% | fale   21% | waga   136.7 | strata 0.0001
+   krok 18000 | widziane 100.0% | NIEwidziane  23.8% | fale   20% | waga   135.9 | strata 0.0001
+   krok 19000 | widziane 100.0% | NIEwidziane  37.4% | fale   20% | waga   133.4 | strata 0.0000
+   krok 20000 | widziane 100.0% | NIEwidziane  49.7% | fale   20% | waga   130.0 | strata 0.0000
+   krok 21000 | widziane 100.0% | NIEwidziane  63.1% | fale   20% | waga   125.5 | strata 0.0000
+   krok 22000 | widziane 100.0% | NIEwidziane  67.0% | fale   20% | waga   121.5 | strata 0.0000
+   krok 23000 | widziane 100.0% | NIEwidziane  72.0% | fale   20% | waga   117.9 | strata 0.0000
+   krok 24000 | widziane 100.0% | NIEwidziane  85.0% | fale   21% | waga   113.6 | strata 0.0000
+   krok 25000 | widziane 100.0% | NIEwidziane  88.3% | fale   21% | waga   110.3 | strata 0.0000
+   krok 26000 | widziane 100.0% | NIEwidziane  89.4% | fale   21% | waga   108.1 | strata 0.0000
+   krok 27000 | widziane 100.0% | NIEwidziane  92.4% | fale   21% | waga   105.2 | strata 0.0000
+   krok 28000 | widziane 100.0% | NIEwidziane  93.9% | fale   20% | waga   102.9 | strata 0.0000
+   krok 29000 | widziane 100.0% | NIEwidziane  94.0% | fale   20% | waga   101.5 | strata 0.0000
+   krok 30000 | widziane 100.0% | NIEwidziane  94.1% | fale   21% | waga   100.7 | strata 0.0000
+   krok 31000 | widziane 100.0% | NIEwidziane  94.3% | fale   21% | waga   100.1 | strata 0.0000
+   krok 32000 | widziane 100.0% | NIEwidziane  94.9% | fale   21% | waga    99.0 | strata 0.0000
+   krok 33000 | widziane 100.0% | NIEwidziane  95.9% | fale   21% | waga    97.7 | strata 0.0000
+   krok 34000 | widziane 100.0% | NIEwidziane  96.5% | fale   21% | waga    97.4 | strata 0.0000
+   krok 35000 | widziane 100.0% | NIEwidziane  96.6% | fale   21% | waga    97.0 | strata 0.0000
+   krok 36000 | widziane 100.0% | NIEwidziane  96.6% | fale   21% | waga    96.9 | strata 0.0000
+   krok 37000 | widziane 100.0% | NIEwidziane  96.5% | fale   21% | waga    96.9 | strata 0.0000
+   krok 38000 | widziane 100.0% | NIEwidziane  97.1% | fale   21% | waga    96.6 | strata 0.0000
+   krok 39000 | widziane 100.0% | NIEwidziane  97.2% | fale   21% | waga    96.3 | strata 0.0000
+   krok 40000 | widziane 100.0% | NIEwidziane  97.2% | fale   21% | waga    96.6 | strata 0.0000
+   krok 41000 | widziane 100.0% | NIEwidziane  97.4% | fale   21% | waga    96.2 | strata 0.0000
+   krok 42000 | widziane 100.0% | NIEwidziane  97.7% | fale   21% | waga    95.6 | strata 0.0000
+   krok 43000 | widziane 100.0% | NIEwidziane  97.4% | fale   21% | waga    95.8 | strata 0.0000
+   krok 44000 | widziane 100.0% | NIEwidziane  97.6% | fale   20% | waga    95.5 | strata 0.0000
+   krok 45000 | widziane 100.0% | NIEwidziane  97.8% | fale   21% | waga    95.7 | strata 0.0000
+   krok 46000 | widziane 100.0% | NIEwidziane  98.1% | fale   21% | waga    95.7 | strata 0.0000
+   krok 47000 | widziane 100.0% | NIEwidziane  97.7% | fale   20% | waga    95.7 | strata 0.0000
+   krok 48000 | widziane 100.0% | NIEwidziane  98.1% | fale   21% | waga    95.4 | strata 0.0000
+   krok 49000 | widziane 100.0% | NIEwidziane  97.9% | fale   21% | waga    95.6 | strata 0.0000
+   krok 50000 | widziane 100.0% | NIEwidziane  97.7% | fale   21% | waga    95.6 | strata 0.0000
+   krok 51000 | widziane 100.0% | NIEwidziane  97.9% | fale   21% | waga    95.2 | strata 0.0000
+   krok 52000 | widziane 100.0% | NIEwidziane  98.1% | fale   21% | waga    95.2 | strata 0.0000
+   krok 53000 | widziane 100.0% | NIEwidziane  97.9% | fale   21% | waga    95.3 | strata 0.0000
+   krok 54000 | widziane 100.0% | NIEwidziane  98.2% | fale   21% | waga    95.1 | strata 0.0000
+   krok 55000 | widziane 100.0% | NIEwidziane  98.0% | fale   21% | waga    95.1 | strata 0.0000
+   krok 56000 | widziane 100.0% | NIEwidziane  98.0% | fale   21% | waga    95.4 | strata 0.0000
+   krok 57000 | widziane 100.0% | NIEwidziane  98.2% | fale   21% | waga    95.2 | strata 0.0000
+   krok 58000 | widziane 100.0% | NIEwidziane  98.3% | fale   21% | waga    94.8 | strata 0.0000
+   krok 59000 | widziane 100.0% | NIEwidziane  98.0% | fale   21% | waga    94.8 | strata 0.0000
+   krok 60000 | widziane 100.0% | NIEwidziane  98.1% | fale   21% | waga    95.1 | strata 0.0000
+neuronow: 131072 | liczb w neuronach: 6946816 | widziane: 100.0% | NIEwidziane:  98.1% | VRAM 20062 MB | czas 10804 s
+fale 131072: [12, 23, 28, 31, 45] (21%)
+skok 131072: krok 21000
+
+Test 7+5 mod 97 = 12 (poprawnie: 12)

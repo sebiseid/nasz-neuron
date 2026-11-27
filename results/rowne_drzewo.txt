@@ -1,0 +1,32 @@
+licze na: NVIDIA GeForce GTX 1650 Ti
+drzewo seed 1 | krok   0 | normalna  10.5% | sciana   7.0% | jeden nos  12.0% |    1 s
+drzewo seed 1 | krok  50 | normalna   0.0% | sciana   0.0% | jeden nos   0.0% |   70 s
+drzewo seed 1 | krok 100 | normalna   0.0% | sciana   0.0% | jeden nos   0.0% |  137 s
+drzewo seed 1 | krok 150 | normalna   0.0% | sciana   0.0% | jeden nos   0.0% |  204 s
+drzewo seed 1 | krok 200 | normalna   0.0% | sciana   0.0% | jeden nos   0.0% |  270 s
+drzewo seed 1 | krok 250 | normalna   0.0% | sciana   0.0% | jeden nos   0.0% |  337 s
+drzewo seed 1 | krok 300 | normalna   6.5% | sciana   0.0% | jeden nos   1.0% |  404 s
+drzewo seed 1 | krok 350 | normalna   0.0% | sciana   0.0% | jeden nos   0.0% |  471 s
+drzewo seed 1 | krok 400 | normalna   0.0% | sciana   0.0% | jeden nos   0.0% |  540 s
+drzewo seed 1 | synapsy 5760 | parametry 18402 | pierwsze >=99% wszedzie: krok None
+drzewo seed 2 | krok   0 | normalna   5.5% | sciana   3.5% | jeden nos   8.5% |    1 s
+drzewo seed 2 | krok  50 | normalna   0.0% | sciana   0.0% | jeden nos   0.0% |   69 s
+drzewo seed 2 | krok 100 | normalna   0.0% | sciana   0.0% | jeden nos   2.5% |  137 s
+drzewo seed 2 | krok 150 | normalna   0.0% | sciana   0.0% | jeden nos   0.5% |  204 s
+drzewo seed 2 | krok 200 | normalna   0.0% | sciana   0.0% | jeden nos   0.0% |  269 s
+drzewo seed 2 | krok 250 | normalna   0.0% | sciana   1.5% | jeden nos   1.0% |  333 s
+drzewo seed 2 | krok 300 | normalna  18.0% | sciana   5.5% | jeden nos  57.0% |  409 s
+drzewo seed 2 | krok 350 | normalna   0.0% | sciana   0.0% | jeden nos   0.0% |  481 s
+drzewo seed 2 | krok 400 | normalna  56.5% | sciana  27.5% | jeden nos  49.0% |  554 s
+drzewo seed 2 | synapsy 5760 | parametry 18402 | pierwsze >=99% wszedzie: krok None
+drzewo seed 3 | krok   0 | normalna   5.0% | sciana   0.0% | jeden nos   4.5% |    1 s
+drzewo seed 3 | krok  50 | normalna   0.0% | sciana   0.0% | jeden nos   0.5% |   69 s
+drzewo seed 3 | krok 100 | normalna   0.0% | sciana   0.0% | jeden nos   0.0% |  141 s
+drzewo seed 3 | krok 150 | normalna   0.0% | sciana   0.0% | jeden nos   0.5% |  208 s
+drzewo seed 3 | krok 200 | normalna   0.0% | sciana   0.0% | jeden nos   0.0% |  281 s
+drzewo seed 3 | krok 250 | normalna   0.5% | sciana   0.0% | jeden nos   0.5% |  355 s
+drzewo seed 3 | krok 300 | normalna  17.0% | sciana   9.0% | jeden nos  76.5% |  429 s
+drzewo seed 3 | krok 350 | normalna   0.0% | sciana   0.5% | jeden nos   3.0% |  500 s
+drzewo seed 3 | krok 400 | normalna  51.0% | sciana  19.5% | jeden nos  92.0% |  573 s
+drzewo seed 3 | synapsy 5760 | parametry 18402 | pierwsze >=99% wszedzie: krok None
+ROWNE DRZEWO 3 seedy | normalna 35.8±31.2 | sciana 15.7±14.1 | jeden nos 47.0±46.0 | krok do 99%: [nan, nan, nan]
